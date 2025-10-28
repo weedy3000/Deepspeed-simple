@@ -18,7 +18,7 @@ import json
 
 # 3. 基础配置
 set_seed(42)  # 确保可复现性
-model_name = "../autodl-fs/model/qwen2.5_3b"  # 替换为你的模型路径
+model_name = "Qwen/Qwen2.5-3B-Instruct"  # 替换为你的模型路径
 output_dir = "./deepspeed_save_model"        # 输出路径
 
 # 4. 加载分词器
