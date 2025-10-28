@@ -30,3 +30,13 @@ Step 6, Loss: 1.2958347797393799
 Step 7, Loss: 1.2927920818328857
 
 Step 8, Loss: 1.2897741794586182
+
+# 使用Deepspeed微调Qwen模型
+cuda版本要求
+CUDA>=11.8
+
+1、自定义deepspeed训练配置，修改ds_config.json
+2、运行
+```
+deepspeed --num_gpus=1 deepspeed_dpo.py
+```
