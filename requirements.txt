@@ -1,0 +1,2 @@
+torch=1.13.1+cu116
+deepspeed=0.13.0
