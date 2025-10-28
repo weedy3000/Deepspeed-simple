@@ -40,3 +40,6 @@ CUDA>=11.8
 ```
 deepspeed --num_gpus=1 deepspeed_dpo.py
 ```
+
+# 训练数据集
+数据集使用Human-Like DPO Dataset
